@@ -1,0 +1,108 @@
+19:08:21.538 INFO server: listening on 127.0.0.1:9999, expecting 4 clients, lead=500 ms, rounds=50, grace=300 ms
+19:08:21.961 INFO server: registered client 1 (c2) at ('127.0.0.1', 55781)
+19:08:21.963 INFO server: registered client 2 (c1) at ('127.0.0.1', 52116)
+19:08:21.963 INFO server: registered client 3 (c3) at ('127.0.0.1', 40733)
+19:08:21.964 INFO server: registered client 4 (c4) at ('127.0.0.1', 40911)
+19:08:21.964 INFO server: all 4 clients registered, waiting for sync
+19:08:22.569 INFO server: all clients synchronised (offsets ms: 1:348.999, 2:0.011, 3:-192.004, 4:-129.991), starting rounds
+19:08:25.049 INFO server: round 1: EXECUTE_AT target=1797786540428119 (+500 ms)
+19:08:25.549 INFO server: round 1: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.013 ms
+19:08:25.754 INFO server: round 2: EXECUTE_AT target=1797786541133208 (+500 ms)
+19:08:26.254 INFO server: round 2: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:26.457 INFO server: round 3: EXECUTE_AT target=1797786541836527 (+500 ms)
+19:08:26.957 INFO server: round 3: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:27.158 INFO server: round 4: EXECUTE_AT target=1797786542537187 (+500 ms)
+19:08:27.658 INFO server: round 4: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:27.860 INFO server: round 5: EXECUTE_AT target=1797786543239656 (+500 ms)
+19:08:27.880 INFO server: round 5: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.011 ms
+19:08:28.081 INFO server: round 6: EXECUTE_AT target=1797786543940274 (+500 ms)
+19:08:28.581 INFO server: round 6: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:28.785 INFO server: round 7: EXECUTE_AT target=1797786544644788 (+500 ms)
+19:08:29.286 INFO server: round 7: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:29.488 INFO server: round 8: EXECUTE_AT target=1797786545347963 (+500 ms)
+19:08:29.989 INFO server: round 8: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:30.191 INFO server: round 9: EXECUTE_AT target=1797786546050800 (+500 ms)
+19:08:30.691 INFO server: round 9: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:30.894 INFO server: round 10: EXECUTE_AT target=1797786546753612 (+500 ms)
+19:08:31.394 INFO server: round 10: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.004 ms
+19:08:31.595 INFO server: round 11: EXECUTE_AT target=1797786547454860 (+500 ms)
+19:08:32.096 INFO server: round 11: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:32.298 INFO server: round 12: EXECUTE_AT target=1797786548157293 (+500 ms)
+19:08:32.798 INFO server: round 12: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:33.002 INFO server: round 13: EXECUTE_AT target=1797786548861086 (+500 ms)
+19:08:33.001 INFO server: round 13: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:33.204 INFO server: round 14: EXECUTE_AT target=1797786549564105 (+500 ms)
+19:08:33.704 INFO server: round 14: executed=4 missed=0 lost=0 dead=0 retx=1 reported_divergence=0.001 ms
+19:08:33.907 INFO server: round 15: EXECUTE_AT target=1797786550267208 (+500 ms)
+19:08:34.407 INFO server: round 15: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:34.609 INFO server: round 16: EXECUTE_AT target=1797786550969556 (+500 ms)
+19:08:35.109 INFO server: round 16: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:35.313 INFO server: round 17: EXECUTE_AT target=1797786551673127 (+500 ms)
+19:08:35.813 INFO server: round 17: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:36.017 INFO server: round 18: EXECUTE_AT target=1797786552377118 (+500 ms)
+19:08:36.517 INFO server: round 18: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:36.721 INFO server: round 19: EXECUTE_AT target=1797786553081345 (+500 ms)
+19:08:37.221 INFO server: round 19: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:37.425 INFO server: round 20: EXECUTE_AT target=1797786553785077 (+500 ms)
+19:08:37.976 INFO server: round 20: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:38.181 INFO server: round 21: EXECUTE_AT target=1797786554541325 (+500 ms)
+19:08:38.168 INFO server: round 21: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:38.371 INFO server: round 22: EXECUTE_AT target=1797786555244197 (+500 ms)
+19:08:38.871 INFO server: round 22: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:39.074 INFO server: round 23: EXECUTE_AT target=1797786555947044 (+500 ms)
+19:08:39.574 INFO server: round 23: executed=4 missed=0 lost=0 dead=0 retx=1 reported_divergence=0.006 ms
+19:08:39.777 INFO server: round 24: EXECUTE_AT target=1797786556650435 (+500 ms)
+19:08:40.277 INFO server: round 24: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:40.481 INFO server: round 25: EXECUTE_AT target=1797786557354377 (+500 ms)
+19:08:40.981 INFO server: round 25: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:41.187 INFO server: round 26: EXECUTE_AT target=1797786558060273 (+500 ms)
+19:08:41.740 INFO server: round 26: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:41.945 INFO server: round 27: EXECUTE_AT target=1797786558818689 (+500 ms)
+19:08:42.446 INFO server: round 27: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:42.648 INFO server: round 28: EXECUTE_AT target=1797786559521107 (+500 ms)
+19:08:43.168 INFO server: round 28: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:48.532 INFO server: round 29: EXECUTE_AT target=1797786560242636 (+500 ms)
+19:08:43.399 INFO server: round 29: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:43.603 INFO server: round 30: EXECUTE_AT target=1797786560947409 (+500 ms)
+19:08:44.104 INFO server: round 30: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.125 ms
+19:08:44.309 INFO server: round 31: EXECUTE_AT target=1797786561653060 (+500 ms)
+19:08:44.809 INFO server: round 31: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:45.014 INFO server: round 32: EXECUTE_AT target=1797786562357771 (+500 ms)
+19:08:45.514 INFO server: round 32: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:45.717 INFO server: round 33: EXECUTE_AT target=1797786563061522 (+500 ms)
+19:08:46.268 INFO server: round 33: executed=4 missed=0 lost=0 dead=0 retx=1 reported_divergence=0.000 ms
+19:08:46.472 INFO server: round 34: EXECUTE_AT target=1797786563816123 (+500 ms)
+19:08:46.972 INFO server: round 34: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.009 ms
+19:08:47.175 INFO server: round 35: EXECUTE_AT target=1797786564519192 (+500 ms)
+19:08:47.675 INFO server: round 35: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:47.878 INFO server: round 36: EXECUTE_AT target=1797786565222395 (+500 ms)
+19:08:53.510 INFO server: round 36: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:48.049 INFO server: round 37: EXECUTE_AT target=1797786565927197 (+500 ms)
+19:08:48.549 INFO server: round 37: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:48.753 INFO server: round 38: EXECUTE_AT target=1797786566631864 (+500 ms)
+19:08:49.254 INFO server: round 38: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:49.456 INFO server: round 39: EXECUTE_AT target=1797786567334378 (+500 ms)
+19:08:49.956 INFO server: round 39: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:50.157 INFO server: round 40: EXECUTE_AT target=1797786568036014 (+500 ms)
+19:08:50.658 INFO server: round 40: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:50.859 INFO server: round 41: EXECUTE_AT target=1797786568737329 (+500 ms)
+19:08:51.359 INFO server: round 41: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:51.560 INFO server: round 42: EXECUTE_AT target=1797786569438802 (+500 ms)
+19:08:52.061 INFO server: round 42: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:52.266 INFO server: round 43: EXECUTE_AT target=1797786570144658 (+500 ms)
+19:08:52.766 INFO server: round 43: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.011 ms
+19:08:52.969 INFO server: round 44: EXECUTE_AT target=1797786570847950 (+500 ms)
+19:08:52.956 INFO server: round 44: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:53.161 INFO server: round 45: EXECUTE_AT target=1797786571553424 (+500 ms)
+19:08:53.661 INFO server: round 45: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:53.862 INFO server: round 46: EXECUTE_AT target=1797786572254045 (+500 ms)
+19:08:54.362 INFO server: round 46: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:54.565 INFO server: round 47: EXECUTE_AT target=1797786572957214 (+500 ms)
+19:08:55.066 INFO server: round 47: executed=4 missed=0 lost=0 dead=0 retx=1 reported_divergence=0.006 ms
+19:08:55.268 INFO server: round 48: EXECUTE_AT target=1797786573660110 (+500 ms)
+19:08:55.768 INFO server: round 48: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.016 ms
+19:08:55.973 INFO server: round 49: EXECUTE_AT target=1797786574365374 (+500 ms)
+19:08:56.473 INFO server: round 49: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.000 ms
+19:08:56.674 INFO server: round 50: EXECUTE_AT target=1797786575066740 (+500 ms)
+19:08:57.175 INFO server: round 50: executed=4 missed=0 lost=0 dead=0 retx=0 reported_divergence=0.001 ms
+19:08:57.278 INFO server: SUMMARY rounds=50 executed=200 missed=0 lost=0 unconfirmed=0 execute_at_tx=204 execute_at_retx=4 dup_reports=0 late_reports=3 malformed=0 deaths=0 rejoins=0 reported_divergence_ms min/median/max = 0.000/0.001/0.125

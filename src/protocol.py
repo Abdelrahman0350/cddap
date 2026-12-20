@@ -6,17 +6,19 @@ Header (18 bytes, network byte order, struct format "!BBHIBBQ"):
   offset size field
   ------ ---- ---------------------------------------------------------
    0      1   Ver(4 bits, high) | MsgType(4 bits, low)
-   1      1   Flags (reserved, 0 in v1)
+   1      1   Flags (bit 0 = RETX, bits 1..7 reserved, sent as 0)
    2      2   ClientID (0 = not yet assigned)
-   4      4   SeqNum  (per-sender counter)
+   4      4   SeqNum  (probe number, or command number for EXECUTE_AT family)
    8      1   Action_Command (0 = none, 1 = BREACH)
    9      1   Payload_Length (bytes after the header)
   10      8   Timestamp, unsigned 64-bit microseconds since Unix epoch
 
 The whole datagram (header + payload) is capped at 256 bytes.
+Phase 2 fills message types 8..10, which v1 reserved, so the header layout
+and version number are unchanged.
 
-Complexity: encode/decode are O(L) time and O(L) space where L <= 238 is the
-payload length (a bounded constant), i.e. O(1) per packet in practice.
+Complexity: encode/decode are O(L) time and space for payload length
+L <= 238, a bounded constant, so O(1) per packet.
 """
 import csv
 import logging
@@ -32,17 +34,22 @@ HEADER_LEN = struct.calcsize(HEADER_FMT)  # 18
 MAX_DATAGRAM = 256
 MAX_PAYLOAD = MAX_DATAGRAM - HEADER_LEN  # 238
 
+FLAG_RETX = 0x01
+
 
 class MsgType(IntEnum):
-    INIT = 0            # client -> server : register
-    INIT_ACK = 1        # server -> client : assigned ClientID + session params
-    DATA = 2            # client -> server : timing probe (carries t1)
-    ACK = 3             # server -> client : probe reply (carries t2, t3)
-    ERROR = 4           # server -> client : error code
-    EXECUTE_AT = 5      # server -> client : absolute deadline (server time)
-    ACTION_CONFIRM = 6  # client -> server : local execution timestamp
-    FIN = 7             # server -> client : session finished
-    # 8..15 reserved (Phase 2: SYNC_REQ / SYNC_RESP, EXEC_NACK, ...)
+    INIT = 0            # C->S register (payload: name)
+    INIT_ACK = 1        # S->C ClientID + session params
+    DATA = 2            # C->S sync probe, ts=t1, payload: sync report
+    ACK = 3             # S->C probe reply, payload: t2, t3
+    ERROR = 4           # S->C error code
+    EXECUTE_AT = 5      # S->C ts = absolute deadline in server time
+    ACTION_CONFIRM = 6  # C->S ts = local exec time, payload: offset, bound
+    FIN = 7             # S->C session finished
+    EXEC_ACK = 8        # C->S command buffered, stop retransmitting
+    DEADLINE_MISS = 9   # C->S command arrived late and was dropped
+    CONFIRM_ACK = 10    # S->C confirm/miss report received
+    # 11..15 reserved
 
 
 class Action(IntEnum):
@@ -106,7 +113,7 @@ def _unpack(fmt, payload):
         raise ProtocolError("bad payload: %s" % e)
 
 
-def pack_probe_reply(t2, t3):          # ACK payload: server rx / tx times
+def pack_probe_reply(t2, t3):                 # ACK: server rx / tx times
     return struct.pack("!QQ", t2, t3)
 
 
@@ -114,39 +121,74 @@ def unpack_probe_reply(payload):
     return _unpack("!QQ", payload)
 
 
-def pack_init_ack(n_clients, lead_ms):  # INIT_ACK payload: session params
-    return struct.pack("!HH", n_clients, lead_ms)
+def pack_init_ack(n_clients, lead_ms, min_samples):
+    return struct.pack("!HHH", n_clients, lead_ms, min_samples)
 
 
 def unpack_init_ack(payload):
-    return _unpack("!HH", payload)
+    return _unpack("!HHH", payload)
 
 
-def pack_confirm(offset_us):            # ACTION_CONFIRM payload: signed offset
-    return struct.pack("!q", offset_us)
+# DATA carries the client's current sync state, so the server knows who is
+# ready and can log every client's offset centrally.
+SYNC_REPORT_FMT = "!qIIH"
+
+
+def pack_sync_report(offset_us, srtt_us, rtt_std_us, n_samples):
+    return struct.pack(SYNC_REPORT_FMT, int(offset_us),
+                       min(int(srtt_us), 0xFFFFFFFF),
+                       min(int(rtt_std_us), 0xFFFFFFFF),
+                       min(int(n_samples), 0xFFFF))
+
+
+def unpack_sync_report(payload):
+    return _unpack(SYNC_REPORT_FMT, payload)
+
+
+def pack_execute(attempt):                    # EXECUTE_AT: attempt number
+    return struct.pack("!B", min(attempt, 255))
+
+
+def unpack_execute(payload):
+    return _unpack("!B", payload)[0] if payload else 0
+
+
+def pack_confirm(offset_us, bound_us):       # offset used + error bound
+    return struct.pack("!qI", int(offset_us), min(int(bound_us), 0xFFFFFFFF))
 
 
 def unpack_confirm(payload):
-    return _unpack("!q", payload)[0]
+    return _unpack("!qI", payload)
+
+
+def pack_miss(lateness_us):
+    return struct.pack("!Q", max(0, int(lateness_us)))
+
+
+def unpack_miss(payload):
+    return _unpack("!Q", payload)[0]
 
 
 # ---- logging helpers ------------------------------------------------------
-def make_logger(name, path):
+def make_logger(name, path, console=True):
     log = logging.getLogger(name)
     log.setLevel(logging.INFO)
     log.handlers = []
     fmt = logging.Formatter("%(asctime)s.%(msecs)03d %(levelname)s "
                             "%(name)s: %(message)s", "%H:%M:%S")
-    for h in (logging.FileHandler(path, mode="w"), logging.StreamHandler()):
+    handlers = [logging.FileHandler(path, mode="w")]
+    if console:
+        handlers.append(logging.StreamHandler())
+    for h in handlers:
         h.setFormatter(fmt)
         log.addHandler(h)
     return log
 
 
 class PacketLog:
-    """Thread-safe CSV log of every sent/received packet (requirement 4)."""
-    COLUMNS = ["wall_us", "dir", "peer", "msg_type", "client_id", "seq",
-               "action", "ts_us", "bytes"]
+    """Thread-safe CSV log of every sent/received packet."""
+    COLUMNS = ["wall_us", "dir", "peer", "msg_type", "flags", "client_id",
+               "seq", "action", "ts_us", "bytes"]
 
     def __init__(self, path):
         self._f = open(path, "w", newline="")
@@ -157,13 +199,18 @@ class PacketLog:
     def log(self, direction, peer, pkt, nbytes, t_us):
         peer = "%s:%s" % (peer[0], peer[1])
         if pkt is None:
-            row = [t_us, direction, peer, "MALFORMED", "", "", "", "", nbytes]
+            row = [t_us, direction, peer, "MALFORMED", "", "", "", "", "",
+                   nbytes]
         else:
-            row = [t_us, direction, peer, pkt.msg_type.name, pkt.client_id,
-                   pkt.seq, pkt.action, pkt.ts_us, nbytes]
+            row = [t_us, direction, peer, pkt.msg_type.name, pkt.flags,
+                   pkt.client_id, pkt.seq, pkt.action, pkt.ts_us, nbytes]
         with self._lock:
             self._w.writerow(row)
+
+    def flush(self):
+        with self._lock:
             self._f.flush()
 
     def close(self):
-        self._f.close()
+        with self._lock:
+            self._f.close()

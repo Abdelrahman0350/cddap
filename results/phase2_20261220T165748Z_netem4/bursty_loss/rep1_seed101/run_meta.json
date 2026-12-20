@@ -1,0 +1,53 @@
+{
+  "scenario": "bursty_loss",
+  "scenario_cfg": {
+    "netem": "loss 5% 10%",
+    "emu": {
+      "loss_pct": 5,
+      "loss_corr_pct": 10
+    },
+    "check": "loss",
+    "tol_ms": 15.0,
+    "desc": "5% loss, 10% correlation; late packets dropped"
+  },
+  "rep": 1,
+  "seed": 101,
+  "impair_mode": "netem",
+  "python": "3.10.12 (main, Dec  2 2026, 15:13:05) [GCC 11.4.0]",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "args": {
+    "scenarios": "all",
+    "reps": 5,
+    "extra_reps": 2,
+    "rounds": 50,
+    "clients": 4,
+    "lead_ms": 500,
+    "port": 9999,
+    "seed": 100,
+    "max_skew_ms": 500,
+    "max_drift_ppm": 50.0,
+    "estimator": "adaptive",
+    "pcap_runs": 2,
+    "impair": "auto",
+    "churn_kill_s": 14.0,
+    "churn_down_s": 5.0,
+    "outroot": "results",
+    "tag": "netem4"
+  },
+  "client_skews_ms": [
+    0,
+    95,
+    367,
+    -301
+  ],
+  "client_drifts_ppm": [
+    40.84,
+    3.92,
+    -14.13,
+    -45.15
+  ],
+  "epoch_anchor_us": 1797785841431866,
+  "netem": "loss 5% 10%",
+  "emu": null,
+  "started_utc": "2026-12-20T17:07:43.522808+00:00"
+}

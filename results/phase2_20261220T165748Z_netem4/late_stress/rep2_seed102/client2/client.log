@@ -1,0 +1,55 @@
+19:11:36.288 INFO c2: registered as client 3 (session: 4 clients, lead 300 ms)
+19:11:37.348 INFO c2: synchronised: 8 samples, offset=349066 us (true 348990 us, error 76 us), srtt=701.1 ms
+19:11:38.017 INFO c2: wake-up calibration: worst overshoot 3.066 ms, spin window 80.000 ms (laggy timers: window fixed at cap)
+19:11:40.565 WARNING c2: DEADLINE MISS seq=1: arrived 50.505 ms after target; dropped
+19:11:41.470 WARNING c2: DEADLINE MISS seq=2: arrived 50.241 ms after target; dropped
+19:11:42.374 WARNING c2: DEADLINE MISS seq=3: arrived 50.232 ms after target; dropped
+19:11:43.277 WARNING c2: DEADLINE MISS seq=4: arrived 50.761 ms after target; dropped
+19:11:43.711 WARNING c2: DEADLINE MISS seq=5: arrived 50.648 ms after target; dropped
+19:11:44.614 WARNING c2: DEADLINE MISS seq=6: arrived 51.772 ms after target; dropped
+19:11:45.522 WARNING c2: DEADLINE MISS seq=7: arrived 50.504 ms after target; dropped
+19:11:46.423 WARNING c2: DEADLINE MISS seq=8: arrived 50.478 ms after target; dropped
+19:11:47.327 WARNING c2: DEADLINE MISS seq=9: arrived 50.464 ms after target; dropped
+19:11:48.233 WARNING c2: DEADLINE MISS seq=10: arrived 50.235 ms after target; dropped
+19:11:54.319 WARNING c2: DEADLINE MISS seq=11: arrived 50.295 ms after target; dropped
+19:11:55.224 WARNING c2: DEADLINE MISS seq=12: arrived 50.481 ms after target; dropped
+19:11:56.128 WARNING c2: DEADLINE MISS seq=13: arrived 50.414 ms after target; dropped
+19:11:57.032 WARNING c2: DEADLINE MISS seq=14: arrived 50.425 ms after target; dropped
+19:11:57.936 WARNING c2: DEADLINE MISS seq=15: arrived 50.437 ms after target; dropped
+19:11:58.838 WARNING c2: DEADLINE MISS seq=16: arrived 50.493 ms after target; dropped
+19:11:59.740 WARNING c2: DEADLINE MISS seq=17: arrived 50.455 ms after target; dropped
+19:12:00.646 WARNING c2: DEADLINE MISS seq=18: arrived 50.590 ms after target; dropped
+19:12:01.548 WARNING c2: DEADLINE MISS seq=19: arrived 50.322 ms after target; dropped
+19:12:02.453 WARNING c2: DEADLINE MISS seq=20: arrived 50.576 ms after target; dropped
+19:12:03.357 WARNING c2: DEADLINE MISS seq=21: arrived 50.216 ms after target; dropped
+19:12:04.262 WARNING c2: DEADLINE MISS seq=22: arrived 50.199 ms after target; dropped
+19:12:05.165 WARNING c2: DEADLINE MISS seq=23: arrived 50.350 ms after target; dropped
+19:12:06.070 WARNING c2: DEADLINE MISS seq=24: arrived 50.233 ms after target; dropped
+19:12:06.974 WARNING c2: DEADLINE MISS seq=25: arrived 50.510 ms after target; dropped
+19:12:07.877 WARNING c2: DEADLINE MISS seq=26: arrived 50.266 ms after target; dropped
+19:12:08.784 WARNING c2: DEADLINE MISS seq=27: arrived 50.847 ms after target; dropped
+19:12:02.680 WARNING c2: DEADLINE MISS seq=28: arrived 50.689 ms after target; dropped
+19:12:03.401 WARNING c2: DEADLINE MISS seq=29: arrived 50.420 ms after target; dropped
+19:12:04.306 WARNING c2: DEADLINE MISS seq=30: arrived 50.589 ms after target; dropped
+19:12:05.214 WARNING c2: DEADLINE MISS seq=31: arrived 51.957 ms after target; dropped
+19:12:06.122 WARNING c2: DEADLINE MISS seq=32: arrived 53.205 ms after target; dropped
+19:12:07.032 WARNING c2: DEADLINE MISS seq=33: arrived 53.001 ms after target; dropped
+19:12:07.938 WARNING c2: DEADLINE MISS seq=34: arrived 51.888 ms after target; dropped
+19:12:08.387 WARNING c2: DEADLINE MISS seq=35: arrived 51.774 ms after target; dropped
+19:12:09.290 WARNING c2: DEADLINE MISS seq=36: arrived 50.316 ms after target; dropped
+19:12:10.196 WARNING c2: DEADLINE MISS seq=37: arrived 50.516 ms after target; dropped
+19:12:11.099 WARNING c2: DEADLINE MISS seq=38: arrived 50.366 ms after target; dropped
+19:12:12.003 WARNING c2: DEADLINE MISS seq=39: arrived 50.744 ms after target; dropped
+19:12:12.905 WARNING c2: DEADLINE MISS seq=40: arrived 50.621 ms after target; dropped
+19:12:13.312 WARNING c2: DEADLINE MISS seq=41: arrived 50.927 ms after target; dropped
+19:12:14.216 WARNING c2: DEADLINE MISS seq=42: arrived 50.586 ms after target; dropped
+19:12:15.119 WARNING c2: DEADLINE MISS seq=43: arrived 50.654 ms after target; dropped
+19:12:16.023 WARNING c2: DEADLINE MISS seq=44: arrived 50.269 ms after target; dropped
+19:12:16.928 WARNING c2: DEADLINE MISS seq=45: arrived 51.167 ms after target; dropped
+19:12:17.831 WARNING c2: DEADLINE MISS seq=46: arrived 50.369 ms after target; dropped
+19:12:18.234 WARNING c2: DEADLINE MISS seq=47: arrived 52.227 ms after target; dropped
+19:12:19.138 WARNING c2: DEADLINE MISS seq=48: arrived 51.077 ms after target; dropped
+19:12:20.044 WARNING c2: DEADLINE MISS seq=49: arrived 50.629 ms after target; dropped
+19:12:20.949 WARNING c2: DEADLINE MISS seq=50: arrived 50.268 ms after target; dropped
+19:12:21.656 INFO c2: FIN received
+19:12:21.708 INFO c2: done: executed=0 deadline_misses=50 dup_execute_at=50 probes ok/sent=236/242 report_retx=1

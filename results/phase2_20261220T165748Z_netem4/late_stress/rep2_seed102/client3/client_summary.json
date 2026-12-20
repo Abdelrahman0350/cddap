@@ -1,0 +1,18 @@
+{
+  "client_id": 1,
+  "name": "c3",
+  "skew_ms": 192,
+  "drift_ppm": 16.09,
+  "estimator": "adaptive",
+  "exit_code": 0,
+  "srtt_us": 701437.660221905,
+  "rtt_std_us": 1729.6308707384494,
+  "executed": 0,
+  "deadline_miss": 50,
+  "dup_execute_at": 50,
+  "report_retx": 1,
+  "probes_sent": 231,
+  "probes_ok": 227,
+  "probes_lost": 0,
+  "init_tries": 2
+}

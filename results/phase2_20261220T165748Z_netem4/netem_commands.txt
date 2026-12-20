@@ -1,0 +1,100 @@
+# Impairment commands actually executed (mode: netem)
+
+# baseline rep 1 seed 101 (netem)
+
+# baseline rep 2 seed 102 (netem)
+
+# baseline rep 3 seed 103 (netem)
+
+# baseline rep 4 seed 104 (netem)
+
+# baseline rep 5 seed 105 (netem)
+
+# delay50 rep 1 seed 101 (netem)
+$ tc qdisc add dev lo root netem delay 50ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# delay50 rep 2 seed 102 (netem)
+$ tc qdisc add dev lo root netem delay 50ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# delay50 rep 3 seed 103 (netem)
+$ tc qdisc add dev lo root netem delay 50ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# delay50 rep 4 seed 104 (netem)
+$ tc qdisc add dev lo root netem delay 50ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# delay50 rep 5 seed 105 (netem)
+$ tc qdisc add dev lo root netem delay 50ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# jitter rep 1 seed 101 (netem)
+$ tc qdisc add dev lo root netem delay 40ms 20ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# jitter rep 2 seed 102 (netem)
+$ tc qdisc add dev lo root netem delay 40ms 20ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# jitter rep 3 seed 103 (netem)
+$ tc qdisc add dev lo root netem delay 40ms 20ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# jitter rep 4 seed 104 (netem)
+$ tc qdisc add dev lo root netem delay 40ms 20ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# jitter rep 5 seed 105 (netem)
+$ tc qdisc add dev lo root netem delay 40ms 20ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# bursty_loss rep 1 seed 101 (netem)
+$ tc qdisc add dev lo root netem loss 5% 10%
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# bursty_loss rep 2 seed 102 (netem)
+$ tc qdisc add dev lo root netem loss 5% 10%
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# bursty_loss rep 3 seed 103 (netem)
+$ tc qdisc add dev lo root netem loss 5% 10%
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# bursty_loss rep 4 seed 104 (netem)
+$ tc qdisc add dev lo root netem loss 5% 10%
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# bursty_loss rep 5 seed 105 (netem)
+$ tc qdisc add dev lo root netem loss 5% 10%
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# late_stress rep 1 seed 101 (netem)
+$ tc qdisc add dev lo root netem delay 350ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# late_stress rep 2 seed 102 (netem)
+$ tc qdisc add dev lo root netem delay 350ms
+$ tc qdisc show dev lo
+$ tc qdisc del dev lo root
+
+# churn rep 1 seed 101 (netem)
+
+# churn rep 2 seed 102 (netem)

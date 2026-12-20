@@ -1,0 +1,18 @@
+{
+  "client_id": 1,
+  "name": "c4",
+  "skew_ms": 456,
+  "drift_ppm": -42.2,
+  "estimator": "adaptive",
+  "exit_code": 0,
+  "srtt_us": 85120.5977981532,
+  "rtt_std_us": 16019.14744532305,
+  "executed": 50,
+  "deadline_miss": 0,
+  "dup_execute_at": 0,
+  "report_retx": 0,
+  "probes_sent": 400,
+  "probes_ok": 399,
+  "probes_lost": 0,
+  "init_tries": 1
+}

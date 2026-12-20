@@ -1,0 +1,55 @@
+19:09:34.321 INFO c4: registered as client 2 (session: 4 clients, lead 500 ms)
+19:09:34.703 INFO c4: synchronised: 8 samples, offset=-391985 us (true -391981 us, error -4 us), srtt=0.2 ms
+19:09:36.351 INFO c4: wake-up calibration: worst overshoot 48.552 ms, spin window 80.000 ms (laggy timers: window fixed at cap)
+19:09:38.040 INFO c4: EXECUTE seq=1 action=BREACH lateness=2 us true_error=138 us
+19:09:38.744 INFO c4: EXECUTE seq=2 action=BREACH lateness=2 us true_error=164 us
+19:09:39.450 INFO c4: EXECUTE seq=3 action=BREACH lateness=0 us true_error=235 us
+19:09:40.155 INFO c4: EXECUTE seq=4 action=BREACH lateness=1 us true_error=270 us
+19:09:40.861 INFO c4: EXECUTE seq=5 action=BREACH lateness=1 us true_error=147 us
+19:09:41.565 INFO c4: EXECUTE seq=6 action=BREACH lateness=1 us true_error=134 us
+19:09:42.265 INFO c4: EXECUTE seq=7 action=BREACH lateness=1 us true_error=144 us
+19:09:42.970 INFO c4: EXECUTE seq=8 action=BREACH lateness=1 us true_error=144 us
+19:09:43.177 INFO c4: EXECUTE seq=9 action=BREACH lateness=1 us true_error=155 us
+19:09:43.880 INFO c4: EXECUTE seq=10 action=BREACH lateness=1 us true_error=146 us
+19:09:44.580 INFO c4: EXECUTE seq=11 action=BREACH lateness=1 us true_error=155 us
+19:09:45.286 INFO c4: EXECUTE seq=12 action=BREACH lateness=1 us true_error=166 us
+19:09:45.989 INFO c4: EXECUTE seq=13 action=BREACH lateness=1 us true_error=152 us
+19:09:46.691 INFO c4: EXECUTE seq=14 action=BREACH lateness=1 us true_error=173 us
+19:09:47.393 INFO c4: EXECUTE seq=15 action=BREACH lateness=1 us true_error=160 us
+19:09:48.095 INFO c4: EXECUTE seq=16 action=BREACH lateness=1 us true_error=170 us
+19:09:48.295 INFO c4: EXECUTE seq=17 action=BREACH lateness=2 us true_error=157 us
+19:09:49.001 INFO c4: EXECUTE seq=18 action=BREACH lateness=1 us true_error=168 us
+19:09:49.704 INFO c4: EXECUTE seq=19 action=BREACH lateness=2 us true_error=176 us
+19:09:50.407 INFO c4: EXECUTE seq=20 action=BREACH lateness=1 us true_error=186 us
+19:09:51.112 INFO c4: EXECUTE seq=21 action=BREACH lateness=1 us true_error=176 us
+19:09:51.815 INFO c4: EXECUTE seq=22 action=BREACH lateness=1 us true_error=187 us
+19:09:52.520 INFO c4: EXECUTE seq=23 action=BREACH lateness=1 us true_error=166 us
+19:09:53.224 INFO c4: EXECUTE seq=24 action=BREACH lateness=1 us true_error=177 us
+19:09:53.411 INFO c4: EXECUTE seq=25 action=BREACH lateness=0 us true_error=174 us
+19:09:54.112 INFO c4: EXECUTE seq=26 action=BREACH lateness=0 us true_error=161 us
+19:09:54.816 INFO c4: EXECUTE seq=27 action=BREACH lateness=1 us true_error=174 us
+19:09:55.517 INFO c4: EXECUTE seq=28 action=BREACH lateness=1 us true_error=149 us
+19:09:56.219 INFO c4: EXECUTE seq=29 action=BREACH lateness=1 us true_error=161 us
+19:09:56.973 INFO c4: EXECUTE seq=30 action=BREACH lateness=1 us true_error=156 us
+19:09:57.678 INFO c4: EXECUTE seq=31 action=BREACH lateness=1 us true_error=166 us
+19:10:03.552 INFO c4: EXECUTE seq=32 action=BREACH lateness=1 us true_error=159 us
+19:09:58.622 INFO c4: EXECUTE seq=33 action=BREACH lateness=1 us true_error=162 us
+19:09:59.327 INFO c4: EXECUTE seq=34 action=BREACH lateness=0 us true_error=153 us
+19:10:00.029 INFO c4: EXECUTE seq=35 action=BREACH lateness=1 us true_error=165 us
+19:10:00.734 INFO c4: EXECUTE seq=36 action=BREACH lateness=0 us true_error=155 us
+19:10:01.436 INFO c4: EXECUTE seq=37 action=BREACH lateness=0 us true_error=164 us
+19:10:02.137 INFO c4: EXECUTE seq=38 action=BREACH lateness=1 us true_error=149 us
+19:10:02.839 INFO c4: EXECUTE seq=39 action=BREACH lateness=0 us true_error=160 us
+19:10:03.037 INFO c4: EXECUTE seq=40 action=BREACH lateness=5 us true_error=154 us
+19:10:03.742 INFO c4: EXECUTE seq=41 action=BREACH lateness=1 us true_error=160 us
+19:10:04.447 INFO c4: EXECUTE seq=42 action=BREACH lateness=1 us true_error=146 us
+19:10:05.150 INFO c4: EXECUTE seq=43 action=BREACH lateness=1 us true_error=158 us
+19:10:05.852 INFO c4: EXECUTE seq=44 action=BREACH lateness=1 us true_error=148 us
+19:10:06.556 INFO c4: EXECUTE seq=45 action=BREACH lateness=1 us true_error=156 us
+19:10:07.318 INFO c4: EXECUTE seq=46 action=BREACH lateness=0 us true_error=153 us
+19:10:08.022 INFO c4: EXECUTE seq=47 action=BREACH lateness=1 us true_error=166 us
+19:10:08.233 INFO c4: EXECUTE seq=48 action=BREACH lateness=1 us true_error=159 us
+19:10:08.937 INFO c4: EXECUTE seq=49 action=BREACH lateness=1 us true_error=168 us
+19:10:09.640 INFO c4: EXECUTE seq=50 action=BREACH lateness=1 us true_error=155 us
+19:10:09.646 INFO c4: FIN received
+19:10:09.701 INFO c4: done: executed=50 deadline_misses=0 dup_execute_at=1 probes ok/sent=89/89 report_retx=2
