@@ -1,0 +1,32 @@
+{
+  "rounds": 50,
+  "executed": 200,
+  "missed": 0,
+  "lost": 0,
+  "unconfirmed": 0,
+  "execute_at_tx": 203,
+  "execute_at_retx": 3,
+  "dup_reports": 0,
+  "late_reports": 5,
+  "malformed": 0,
+  "deaths": 0,
+  "rejoins": 0,
+  "args": {
+    "host": "127.0.0.1",
+    "port": 9999,
+    "clients": 4,
+    "rounds": 50,
+    "lead_ms": 500,
+    "grace_ms": 300,
+    "confirm_wait_ms": 1000,
+    "gap_ms": 200,
+    "min_samples": 8,
+    "settle_s": 3.0,
+    "rto_min_ms": 50,
+    "rto_max_ms": 400,
+    "dead_after_s": 3.0,
+    "wait_timeout": 40.0,
+    "outdir": "../results/phase2_20261220T165748Z_netem4/bursty_loss/rep5_seed105/server",
+    "quiet": true
+  }
+}

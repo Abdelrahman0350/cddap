@@ -1,0 +1,18 @@
+{
+  "client_id": 2,
+  "name": "c2",
+  "skew_ms": 399,
+  "drift_ppm": -39.16,
+  "estimator": "adaptive",
+  "exit_code": 0,
+  "srtt_us": 156.48186204002772,
+  "rtt_std_us": 39.0314696277475,
+  "executed": 50,
+  "deadline_miss": 0,
+  "dup_execute_at": 0,
+  "report_retx": 0,
+  "probes_sent": 87,
+  "probes_ok": 87,
+  "probes_lost": 0,
+  "init_tries": 1
+}
